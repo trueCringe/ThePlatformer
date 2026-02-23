@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - coin
+  - spikes
+  - door
+  - enemy
+  - bossHealUp
+  - boss1
+  - healUp
+  - JP
+  - lader
+  - saw
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: bg
+    uniqueID: 2954069467
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: lvl
+    uniqueID: 658004469
+    locked: 0
+  - name: colectables
+    uniqueID: 2326987827
+    locked: 0
+  - name: enemies
+    uniqueID: 4164529257
+    locked: 0
+  - name: player
+    uniqueID: 2461174207
+    locked: 0
